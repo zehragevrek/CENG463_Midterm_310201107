@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+model & intervention & threshold & Accuracy & Macro-F1 & Precision (yes) & Recall (yes) & F1 (yes) & Recall (no) & FN & FP & PR-AUC \\
+\midrule
+Logistic regression & none & 0.5000 & 0.8921 & 0.6148 & 0.6298 & 0.1866 & 0.2879 & 0.9855 & 645 & 87 & 0.4123 \\
+Logistic regression & random oversampling & 0.5000 & 0.7572 & 0.6130 & 0.2692 & 0.6280 & 0.3768 & 0.7743 & 295 & 1352 & 0.4093 \\
+Logistic regression & class\_weight='balanced' & 0.5000 & 0.7558 & 0.6132 & 0.2694 & 0.6356 & 0.3784 & 0.7717 & 289 & 1367 & 0.4094 \\
+Logistic regression & decision threshold & 0.2100 & 0.8761 & 0.6877 & 0.4674 & 0.4250 & 0.4452 & 0.9359 & 456 & 384 & 0.4123 \\
+Naive Bayes (CategoricalNB) & none & 0.5000 & 0.8730 & 0.6543 & 0.4428 & 0.3317 & 0.3792 & 0.9447 & 530 & 331 & 0.3850 \\
+Naive Bayes (CategoricalNB) & random oversampling & 0.5000 & 0.7318 & 0.5940 & 0.2483 & 0.6381 & 0.3575 & 0.7442 & 287 & 1532 & 0.3680 \\
+Naive Bayes (CategoricalNB) & decision threshold & 0.3800 & 0.8589 & 0.6570 & 0.3957 & 0.3922 & 0.3939 & 0.9207 & 482 & 475 & 0.3850 \\
+k-NN & none & 0.5000 & 0.8904 & 0.6376 & 0.5772 & 0.2358 & 0.3348 & 0.9771 & 606 & 137 & 0.3095 \\
+k-NN & random oversampling & 0.5000 & 0.7698 & 0.6037 & 0.2597 & 0.5233 & 0.3471 & 0.8025 & 378 & 1183 & 0.2341 \\
+k-NN & decision threshold & 0.2100 & 0.8613 & 0.6590 & 0.4034 & 0.3897 & 0.3964 & 0.9237 & 484 & 457 & 0.3095 \\
+\bottomrule
+\end{tabular}

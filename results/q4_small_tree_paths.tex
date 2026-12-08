@@ -1,0 +1,14 @@
+\begin{tabular}{rllrrrr}
+\toprule
+leaf & decision path & predicted & train rows & train yes \% & validation rows & validation yes \% \\
+\midrule
+3 & poutcome != success AND contact != missing AND housing != yes & yes & 10775 & 16.2 & 2278 & 16.3 \\
+4 & poutcome != success AND contact != missing AND housing = yes & no & 10736 & 8.4 & 2324 & 8.7 \\
+6 & poutcome != success AND contact = missing AND marital != married & no & 3499 & 5.5 & 738 & 5.3 \\
+7 & poutcome != success AND contact = missing AND marital = married & no & 5594 & 3.2 & 1210 & 2.8 \\
+10 & poutcome = success AND campaign <= 6.5 AND housing != no & yes & 317 & 55.5 & 72 & 50.0 \\
+11 & poutcome = success AND campaign <= 6.5 AND housing = no & yes & 715 & 71.2 & 156 & 70.5 \\
+13 & poutcome = success AND campaign > 6.5 AND campaign <= 10.0 & no & 10 & 0.0 & 4 & 0.0 \\
+14 & poutcome = success AND campaign > 6.5 AND campaign > 10.0 & yes & 1 & 100.0 & 0 & NaN \\
+\bottomrule
+\end{tabular}

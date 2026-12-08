@@ -1,0 +1,6 @@
+column,issue,evidence
+duration,known only after the call has ended (post-outcome information),median call: 164 s (no) vs 426 s (yes)
+"pdays, previous, poutcome",three encodings of the same fact ('never contacted before'),"pdays=-1: 36,954; previous=0: 36,954; both: 36,954; poutcome='unknown' among them: 36,954"
+default,near-constant,'yes' in 1.8% of rows
+"day, month",date of last contact without the year; rows span several years,the file is ordered by date; the same month appears in different years (see time plot)
+poutcome,very strong single category,'success' -> 64.7% yes (overall 11.7%)

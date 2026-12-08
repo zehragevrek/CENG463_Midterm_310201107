@@ -1,0 +1,41 @@
+alpha,non-zero Lasso coefficients,zeroed features
+0.0001,8,
+0.00012663801734674035,8,
+0.0001603718743751331,8,
+0.0002030917620904735,8,
+0.00025719138090593444,8,
+0.0003257020655659783,8,
+0.0004124626382901352,8,
+0.0005223345074266843,8,
+0.0006614740641230146,8,
+0.0008376776400682916,8,
+0.0010608183551394483,8,
+0.0013433993325989001,8,
+0.0017012542798525892,8,
+0.002154434690031882,8,
+0.0027283333764867696,8,
+0.003455107294592218,8,
+0.004375479375074184,7,Population
+0.005541020330009492,7,Population
+0.007017038286703823,7,Population
+0.008886238162743407,7,Population
+0.011253355826007646,7,Population
+0.014251026703029978,7,Population
+0.018047217668271703,7,Population
+0.022854638641349907,6,"AveRooms, Population"
+0.028942661247167517,6,"AveRooms, Population"
+0.03665241237079626,5,"AveRooms, AveBedrms, Population"
+0.046415888336127774,5,"AveRooms, AveBedrms, Population"
+0.05878016072274912,4,"AveRooms, AveBedrms, Population, AveOccup"
+0.07443803013251689,3,"AveRooms, AveBedrms, Population, AveOccup, Longitude"
+0.09426684551178854,3,"AveRooms, AveBedrms, Population, AveOccup, Longitude"
+0.11937766417144358,2,"AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.15117750706156616,2,"AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.19144819761699575,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.24244620170823283,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.30702906297578497,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.38881551803080855,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.49238826317067363,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.6235507341273913,1,"HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+0.7896522868499725,0,"MedInc, HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"
+1.0,0,"MedInc, HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude"

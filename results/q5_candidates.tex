@@ -1,0 +1,13 @@
+\begin{tabular}{llll}
+\toprule
+candidate & from & family & frozen hyperparameters \\
+\midrule
+Logistic regression & Q2 & linear & C=100, class\_weight=None \\
+Naive Bayes & Q2 & probabilistic & alpha=0.01, n\_bins=5 \\
+k-NN & Q2 & instance-based & n\_neighbors=5, p=1, weights=uniform \\
+Decision tree & Q4 & single tree & ccp\_alpha=0.001, class\_weight=balanced, criterion=gini, max\_depth=12, min\_samples\_leaf=1 \\
+Random forest & Q4 & ensemble (bagging) & class\_weight=balanced\_subsample, max\_depth=None, max\_features=0.33, min\_samples\_leaf=5, n\_estimators=300 \\
+AdaBoost & Q4 & ensemble (boosting) & n\_estimators=300, learning\_rate=1.0, balanced=True \\
+Gradient boosting & Q4 & ensemble (boosting) & n\_estimators=200, learning\_rate=0.1, max\_depth=3, balanced=True \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,9 @@
+outcome,pattern,errors,share of this error type %
+FN,FN-1 no contact history and unknown contact channel,72,13.584905660377359
+FN,FN-2 no contact history; housing loan or called May-Aug,296,55.84905660377358
+FN,FN-3 no contact history; other,91,17.169811320754718
+FN,FN-4 contacted before,71,13.39622641509434
+FP,FP-1 previous campaign was a success,76,22.9607250755287
+FP,FP-2 contacted before (failure / other outcome),167,50.453172205438065
+FP,FP-3 called in Mar/Sep/Oct/Dec,54,16.31419939577039
+FP,FP-4 other,34,10.27190332326284

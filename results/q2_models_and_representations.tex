@@ -1,0 +1,11 @@
+\begin{tabular}{lll}
+\toprule
+model & representation & role \\
+\midrule
+Dummy (majority class) & none: always predicts the most frequent class ('no') & reference score obtained without learning \\
+Logistic regression & Q1 pipeline: scaled numeric + pdays-missing indicator + one-hot categorical (51 features) & linear model \\
+Naive Bayes - CategoricalNB & numeric columns cut into quantile bins; categorical columns as integer codes & one categorical likelihood for every feature of the mixed data \\
+Naive Bayes - GaussianNB & Q1 pipeline (51 features) & representation comparison: Gaussian likelihood on scaled and 0/1 columns \\
+k-nearest neighbours & Q1 pipeline (51 features, numeric scaled) & distance-based model \\
+\bottomrule
+\end{tabular}

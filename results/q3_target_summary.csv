@@ -1,0 +1,10 @@
+statistic,value
+mean ($),206855.81690891474
+median ($),179700.0
+std ($),115395.61587441387
+min ($),14999.000000000002
+max ($),500000.99999999994
+skewness,0.9777632739098341
+rows at the cap,965.0
+share at the cap %,4.675387596899225
+rows with HouseAge at its max (52),1273.0

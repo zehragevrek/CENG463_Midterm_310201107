@@ -1,0 +1,21 @@
+csv row,outcome,p_yes,pattern,age,job,balance,housing,loan,contact,month,campaign,pdays,previous,poutcome
+1767,FN,0.0014198509360874795,FN-1 no contact history and unknown contact channel,32,blue-collar,-1,yes,no,,may,1,,0,
+8442,FN,0.0015465628707250635,FN-1 no contact history and unknown contact channel,40,self-employed,-754,yes,yes,,jun,3,,0,
+1832,FN,0.0018945816529178992,FN-1 no contact history and unknown contact channel,40,blue-collar,10,yes,no,,may,2,,0,
+11252,FN,0.0019763118210599424,FN-1 no contact history and unknown contact channel,33,technician,4,yes,yes,,jun,2,,0,
+13666,FN,0.002833089860261394,FN-2 no contact history; housing loan or called May-Aug,33,blue-collar,-191,yes,yes,cellular,jul,4,,0,
+1247,FN,0.003151159718230676,FN-1 no contact history and unknown contact channel,49,services,-8,yes,no,,may,1,,0,
+5283,FN,0.003335800613750607,FN-1 no contact history and unknown contact channel,30,blue-collar,278,yes,yes,,may,1,,0,
+3557,FN,0.0034556354178934003,FN-1 no contact history and unknown contact channel,46,blue-collar,668,yes,no,,may,2,,0,
+6005,FN,0.003529938769665682,FN-1 no contact history and unknown contact channel,59,services,-22,yes,no,,may,3,,0,
+7324,FN,0.0035491347004766157,FN-1 no contact history and unknown contact channel,33,blue-collar,127,yes,no,,may,2,,0,
+41495,FP,0.99703376322048,FP-1 previous campaign was a success,28,management,1633,no,no,cellular,sep,1,95.0,1,success
+41687,FP,0.9960453830017167,FP-1 previous campaign was a success,26,management,170,no,no,cellular,oct,2,109.0,1,success
+41403,FP,0.9956804090929269,FP-1 previous campaign was a success,32,management,1270,no,no,cellular,sep,1,15.0,3,success
+43276,FP,0.9954555071924956,FP-1 previous campaign was a success,75,retired,1765,no,no,telephone,mar,2,181.0,2,success
+45047,FP,0.9942830474679664,FP-1 previous campaign was a success,69,retired,4189,no,no,cellular,oct,4,96.0,2,success
+43449,FP,0.9919071751478333,FP-1 previous campaign was a success,62,retired,2917,no,no,cellular,apr,1,188.0,1,success
+42475,FP,0.9897925569319955,FP-2 contacted before (failure / other outcome),22,student,1258,no,no,cellular,dec,1,156.0,1,failure
+45105,FP,0.9888406637484365,FP-1 previous campaign was a success,36,technician,2779,no,no,cellular,oct,1,182.0,4,success
+42888,FP,0.987405121125723,FP-1 previous campaign was a success,28,management,5474,no,no,cellular,feb,4,191.0,5,success
+40796,FP,0.9870236223889093,FP-1 previous campaign was a success,24,self-employed,2376,no,no,cellular,aug,1,106.0,1,success

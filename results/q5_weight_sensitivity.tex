@@ -1,0 +1,38 @@
+\begin{tabular}{lrrrrrllr}
+\toprule
+weight profile & performance & robustness & interpretability & cost & complexity & winner & runner-up & margin \\
+\midrule
+base & 0.400 & 0.200 & 0.150 & 0.150 & 0.100 & Decision tree & Random forest & 0.067 \\
+equal weights & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & Logistic regression & Decision tree & 0.068 \\
+performance only & 1.000 & 0.000 & 0.000 & 0.000 & 0.000 & Random forest & Decision tree & 0.264 \\
+performance + robustness & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & Random forest & Decision tree & 0.313 \\
+deployment (cost-heavy) & 0.300 & 0.200 & 0.100 & 0.300 & 0.100 & Decision tree & Logistic regression & 0.063 \\
+explainability-heavy & 0.300 & 0.100 & 0.400 & 0.100 & 0.100 & Logistic regression & Decision tree & 0.037 \\
+performance x 0 & 0.000 & 0.333 & 0.250 & 0.250 & 0.167 & Logistic regression & Decision tree & 0.323 \\
+performance x 0.5 & 0.250 & 0.250 & 0.187 & 0.187 & 0.125 & Logistic regression & Decision tree & 0.059 \\
+performance x 1.5 & 0.500 & 0.167 & 0.125 & 0.125 & 0.083 & Decision tree & Random forest & 0.012 \\
+performance x 2 & 0.571 & 0.143 & 0.107 & 0.107 & 0.071 & Random forest & Decision tree & 0.027 \\
+performance x 3 & 0.667 & 0.111 & 0.083 & 0.083 & 0.056 & Random forest & Decision tree & 0.080 \\
+robustness x 0 & 0.500 & 0.000 & 0.187 & 0.187 & 0.125 & Decision tree & Naive Bayes & 0.101 \\
+robustness x 0.5 & 0.444 & 0.111 & 0.167 & 0.167 & 0.111 & Decision tree & Random forest & 0.115 \\
+robustness x 1.5 & 0.364 & 0.273 & 0.136 & 0.136 & 0.091 & Decision tree & Random forest & 0.028 \\
+robustness x 2 & 0.333 & 0.333 & 0.125 & 0.125 & 0.083 & Logistic regression & Random forest & 0.021 \\
+robustness x 3 & 0.286 & 0.429 & 0.107 & 0.107 & 0.071 & Logistic regression & Random forest & 0.059 \\
+interpretability x 0 & 0.471 & 0.235 & 0.000 & 0.176 & 0.118 & Random forest & Decision tree & 0.009 \\
+interpretability x 0.5 & 0.432 & 0.216 & 0.081 & 0.162 & 0.108 & Decision tree & Random forest & 0.032 \\
+interpretability x 1.5 & 0.372 & 0.186 & 0.209 & 0.140 & 0.093 & Decision tree & Logistic regression & 0.058 \\
+interpretability x 2 & 0.348 & 0.174 & 0.261 & 0.130 & 0.087 & Decision tree & Logistic regression & 0.022 \\
+interpretability x 3 & 0.308 & 0.154 & 0.346 & 0.115 & 0.077 & Logistic regression & Decision tree & 0.038 \\
+cost x 0 & 0.471 & 0.235 & 0.176 & 0.000 & 0.118 & Random forest & Decision tree & 0.092 \\
+cost x 0.5 & 0.432 & 0.216 & 0.162 & 0.081 & 0.108 & Random forest & Decision tree & 0.006 \\
+cost x 1.5 & 0.372 & 0.186 & 0.140 & 0.209 & 0.093 & Decision tree & Logistic regression & 0.099 \\
+cost x 2 & 0.348 & 0.174 & 0.130 & 0.261 & 0.087 & Decision tree & Logistic regression & 0.097 \\
+cost x 3 & 0.308 & 0.154 & 0.115 & 0.346 & 0.077 & Decision tree & Logistic regression & 0.095 \\
+complexity x 0 & 0.444 & 0.222 & 0.167 & 0.167 & 0.000 & Decision tree & Random forest & 0.047 \\
+complexity x 0.5 & 0.421 & 0.211 & 0.158 & 0.158 & 0.053 & Decision tree & Random forest & 0.058 \\
+complexity x 1.5 & 0.381 & 0.190 & 0.143 & 0.143 & 0.143 & Decision tree & Random forest & 0.076 \\
+complexity x 2 & 0.364 & 0.182 & 0.136 & 0.136 & 0.182 & Decision tree & Random forest & 0.084 \\
+complexity x 3 & 0.333 & 0.167 & 0.125 & 0.125 & 0.250 & Decision tree & Logistic regression & 0.084 \\
+base weights, rank normalisation & 0.400 & 0.200 & 0.150 & 0.150 & 0.100 & Decision tree & Random forest & 0.113 \\
+\bottomrule
+\end{tabular}

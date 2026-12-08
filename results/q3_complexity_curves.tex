@@ -1,0 +1,26 @@
+\begin{tabular}{llrrr}
+\toprule
+experiment & value & train RMSE (\$) & CV RMSE (\$) & CV RMSE std (\$) \\
+\midrule
+decision tree: max\_depth & 1 & 95850 & 96021 & 1363 \\
+decision tree: max\_depth & 2 & 85740 & 85987 & 1092 \\
+decision tree: max\_depth & 3 & 78475 & 79405 & 1357 \\
+decision tree: max\_depth & 4 & 73806 & 74820 & 1623 \\
+decision tree: max\_depth & 6 & 64381 & 68152 & 1640 \\
+decision tree: max\_depth & 8 & 55263 & 64916 & 2093 \\
+decision tree: max\_depth & 10 & 44530 & 64755 & 1696 \\
+decision tree: max\_depth & 12 & 33620 & 67570 & 1861 \\
+decision tree: max\_depth & 15 & 19695 & 70791 & 1724 \\
+decision tree: max\_depth & 20 & 5885 & 72440 & 1889 \\
+decision tree: max\_depth & 25 & 1139 & 72832 & 1588 \\
+OLS: polynomial degree (quantile-transformed features) & 1 & 72239 & 72325 & 1414 \\
+OLS: polynomial degree (quantile-transformed features) & 2 & 63098 & 63634 & 1074 \\
+OLS: polynomial degree (quantile-transformed features) & 3 & 57680 & 60313 & 1437 \\
+OLS: polynomial degree (quantile-transformed features) & 4 & 53860 & 65865 & 4594 \\
+OLS: polynomial degree (quantile-transformed features) & 5 & 48609 & 155077 & 52568 \\
+OLS: polynomial degree (standardised raw features) & 1 & 72335 & 72703 & 1361 \\
+OLS: polynomial degree (standardised raw features) & 2 & 64633 & 310485 & 301792 \\
+OLS: polynomial degree (standardised raw features) & 3 & 58033 & 49693426 & 84403183 \\
+OLS: polynomial degree (standardised raw features) & 4 & 53334 & 2207644324 & 4401396423 \\
+\bottomrule
+\end{tabular}

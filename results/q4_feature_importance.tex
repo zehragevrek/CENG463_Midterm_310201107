@@ -1,0 +1,66 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & feature & built-in importance & permutation drop macro-F1 & permutation drop macro-F1 std & permutation drop ROC-AUC & permutation drop ROC-AUC std & built-in rank & permutation rank (ROC-AUC) \\
+\midrule
+Decision tree & age & 0.0100 & 0.0033 & 0.0013 & 0.0008 & 0.0014 & 10 & 9 \\
+Decision tree & balance & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 13 & 13 \\
+Decision tree & day & 0.0751 & 0.0281 & 0.0013 & 0.0244 & 0.0017 & 5 & 4 \\
+Decision tree & campaign & 0.0225 & 0.0202 & 0.0025 & 0.0046 & 0.0027 & 7 & 8 \\
+Decision tree & pdays & 0.0180 & 0.0016 & 0.0007 & 0.0007 & 0.0007 & 8 & 10 \\
+Decision tree & previous & 0.0283 & 0.0209 & 0.0022 & 0.0071 & 0.0020 & 6 & 6 \\
+Decision tree & job & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 13 & 13 \\
+Decision tree & marital & 0.0180 & -0.0007 & 0.0003 & 0.0064 & 0.0028 & 9 & 7 \\
+Decision tree & education & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 13 & 13 \\
+Decision tree & default & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 13 & 13 \\
+Decision tree & housing & 0.0881 & 0.0461 & 0.0036 & 0.0195 & 0.0029 & 4 & 5 \\
+Decision tree & loan & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 13 & 13 \\
+Decision tree & contact & 0.1754 & 0.0729 & 0.0022 & 0.1037 & 0.0061 & 3 & 1 \\
+Decision tree & month & 0.2468 & 0.1199 & 0.0040 & 0.0609 & 0.0038 & 2 & 2 \\
+Decision tree & poutcome & 0.3179 & 0.0272 & 0.0014 & 0.0291 & 0.0022 & 1 & 3 \\
+Random forest & age & 0.1244 & 0.0058 & 0.0029 & 0.0113 & 0.0032 & 2 & 6 \\
+Random forest & balance & 0.1591 & -0.0012 & 0.0027 & 0.0072 & 0.0038 & 1 & 10 \\
+Random forest & day & 0.1121 & 0.0205 & 0.0028 & 0.0234 & 0.0029 & 4 & 3 \\
+Random forest & campaign & 0.0559 & -0.0018 & 0.0026 & 0.0082 & 0.0020 & 9 & 9 \\
+Random forest & pdays & 0.0665 & 0.0005 & 0.0022 & 0.0090 & 0.0022 & 7 & 7 \\
+Random forest & previous & 0.0190 & 0.0007 & 0.0007 & 0.0028 & 0.0013 & 13 & 11 \\
+Random forest & job & 0.0640 & -0.0004 & 0.0016 & 0.0002 & 0.0015 & 8 & 14 \\
+Random forest & marital & 0.0305 & -0.0007 & 0.0019 & 0.0082 & 0.0025 & 12 & 8 \\
+Random forest & education & 0.0379 & -0.0027 & 0.0023 & 0.0007 & 0.0020 & 11 & 13 \\
+Random forest & default & 0.0017 & -0.0000 & 0.0001 & -0.0005 & 0.0004 & 15 & 15 \\
+Random forest & housing & 0.0438 & 0.0182 & 0.0036 & 0.0137 & 0.0025 & 10 & 5 \\
+Random forest & loan & 0.0184 & 0.0047 & 0.0016 & 0.0023 & 0.0009 & 14 & 12 \\
+Random forest & contact & 0.0698 & 0.0617 & 0.0030 & 0.0682 & 0.0027 & 6 & 1 \\
+Random forest & month & 0.1155 & 0.0818 & 0.0032 & 0.0681 & 0.0066 & 3 & 2 \\
+Random forest & poutcome & 0.0814 & 0.0240 & 0.0019 & 0.0187 & 0.0023 & 5 & 4 \\
+AdaBoost & age & 0.0854 & 0.0082 & 0.0035 & 0.0083 & 0.0020 & 4 & 7 \\
+AdaBoost & balance & 0.0422 & 0.0049 & 0.0020 & 0.0100 & 0.0025 & 8 & 5 \\
+AdaBoost & day & 0.0430 & 0.0024 & 0.0018 & 0.0037 & 0.0008 & 7 & 10 \\
+AdaBoost & campaign & 0.0622 & 0.0039 & 0.0020 & 0.0080 & 0.0022 & 5 & 8 \\
+AdaBoost & pdays & 0.1943 & 0.0106 & 0.0017 & 0.0064 & 0.0011 & 2 & 9 \\
+AdaBoost & previous & 0.0017 & 0.0001 & 0.0006 & 0.0001 & 0.0001 & 14 & 14 \\
+AdaBoost & job & 0.0049 & -0.0004 & 0.0005 & 0.0003 & 0.0002 & 13 & 13 \\
+AdaBoost & marital & 0.0225 & 0.0007 & 0.0025 & 0.0087 & 0.0025 & 10 & 6 \\
+AdaBoost & education & 0.0096 & -0.0025 & 0.0009 & 0.0003 & 0.0006 & 11 & 12 \\
+AdaBoost & default & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 15 & 15 \\
+AdaBoost & housing & 0.0348 & 0.0095 & 0.0027 & 0.0162 & 0.0029 & 9 & 4 \\
+AdaBoost & loan & 0.0095 & -0.0013 & 0.0014 & 0.0006 & 0.0007 & 12 & 11 \\
+AdaBoost & contact & 0.0586 & 0.0439 & 0.0027 & 0.0686 & 0.0047 & 6 & 1 \\
+AdaBoost & month & 0.3237 & 0.0429 & 0.0038 & 0.0295 & 0.0025 & 1 & 2 \\
+AdaBoost & poutcome & 0.1076 & 0.0203 & 0.0010 & 0.0229 & 0.0020 & 3 & 3 \\
+Gradient boosting & age & 0.0608 & 0.0079 & 0.0017 & 0.0063 & 0.0018 & 8 & 10 \\
+Gradient boosting & balance & 0.0683 & 0.0056 & 0.0023 & 0.0096 & 0.0028 & 7 & 6 \\
+Gradient boosting & day & 0.0702 & 0.0659 & 0.0015 & 0.0311 & 0.0022 & 6 & 3 \\
+Gradient boosting & campaign & 0.0340 & 0.0096 & 0.0021 & 0.0077 & 0.0021 & 9 & 8 \\
+Gradient boosting & pdays & 0.0729 & 0.0143 & 0.0017 & 0.0069 & 0.0011 & 4 & 9 \\
+Gradient boosting & previous & 0.0091 & 0.0024 & 0.0009 & 0.0007 & 0.0007 & 12 & 14 \\
+Gradient boosting & job & 0.0089 & 0.0007 & 0.0010 & 0.0010 & 0.0008 & 13 & 12 \\
+Gradient boosting & marital & 0.0274 & 0.0032 & 0.0021 & 0.0082 & 0.0019 & 10 & 7 \\
+Gradient boosting & education & 0.0075 & -0.0003 & 0.0011 & 0.0008 & 0.0008 & 14 & 13 \\
+Gradient boosting & default & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 15 & 15 \\
+Gradient boosting & housing & 0.0705 & 0.0111 & 0.0023 & 0.0109 & 0.0022 & 5 & 5 \\
+Gradient boosting & loan & 0.0104 & 0.0025 & 0.0019 & 0.0011 & 0.0010 & 11 & 11 \\
+Gradient boosting & contact & 0.1447 & 0.0610 & 0.0031 & 0.0690 & 0.0043 & 3 & 1 \\
+Gradient boosting & month & 0.1766 & 0.1186 & 0.0050 & 0.0655 & 0.0046 & 2 & 2 \\
+Gradient boosting & poutcome & 0.2387 & 0.0225 & 0.0020 & 0.0202 & 0.0016 & 1 & 4 \\
+\bottomrule
+\end{tabular}

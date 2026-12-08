@@ -1,0 +1,18 @@
+\begin{tabular}{lrrrrr}
+\toprule
+model & learning\_rate & balanced & best n\_estimators & CV macro-F1 & CV std \\
+\midrule
+AdaBoost & 0.1000 & False & 10 & 0.6157 & 0.0098 \\
+AdaBoost & 0.1000 & True & 10 & 0.6157 & 0.0098 \\
+AdaBoost & 0.5000 & False & 200 & 0.6024 & 0.0090 \\
+AdaBoost & 0.5000 & True & 300 & 0.6195 & 0.0092 \\
+AdaBoost & 1.0000 & False & 10 & 0.6157 & 0.0098 \\
+AdaBoost & 1.0000 & True & 300 & 0.6210 & 0.0082 \\
+Gradient boosting & 0.0300 & False & 300 & 0.6229 & 0.0118 \\
+Gradient boosting & 0.0300 & True & 300 & 0.6580 & 0.0069 \\
+Gradient boosting & 0.1000 & False & 300 & 0.6407 & 0.0135 \\
+Gradient boosting & 0.1000 & True & 200 & 0.6675 & 0.0080 \\
+Gradient boosting & 0.3000 & False & 300 & 0.6491 & 0.0173 \\
+Gradient boosting & 0.3000 & True & 300 & 0.6664 & 0.0052 \\
+\bottomrule
+\end{tabular}

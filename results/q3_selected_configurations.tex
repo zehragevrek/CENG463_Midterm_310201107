@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+model & selected hyperparameters & CV RMSE (\$) & CV RMSE std (\$) & train RMSE (\$) & CV MAE (\$) & CV R2 & search time (s) \\
+\midrule
+Dummy (mean) & - & 115512.602 & 2158.574 & 115516.039 & 91305.111 & -0.001 & 0.646 \\
+OLS & - & 72703.354 & 1360.684 & 72334.669 & 53024.350 & 0.603 & 0.544 \\
+Ridge & alpha=10 & 72701.223 & 1363.900 & 72335.924 & 53019.748 & 0.603 & 0.735 \\
+Lasso & alpha=0.001778 & 72685.955 & 1364.679 & 72347.529 & 53047.390 & 0.603 & 0.188 \\
+Decision tree & max\_depth=15, min\_samples\_leaf=20 & 60660.433 & 1893.018 & 50914.749 & 40929.641 & 0.724 & 0.561 \\
+Random forest & max\_features=0.33, min\_samples\_leaf=1 & 49889.585 & 1453.091 & 18569.979 & 33620.448 & 0.813 & 12.273 \\
+\bottomrule
+\end{tabular}

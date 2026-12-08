@@ -1,0 +1,11 @@
+\begin{tabular}{lll}
+\toprule
+model & type & tuned \\
+\midrule
+Decision tree & single tree & criterion, max\_depth, min\_samples\_leaf, ccp\_alpha, class\_weight \\
+Random forest & bagging + random feature subsets & max\_depth, max\_features, min\_samples\_leaf, class\_weight (100 trees); number of trees studied in (c) \\
+AdaBoost & boosting of depth-1 trees (stumps) & n\_estimators, learning\_rate, class weighting \\
+Gradient boosting & boosting of depth-3 regression trees (log-loss) & n\_estimators, learning\_rate, class weighting \\
+Naive Bayes (CategoricalNB) & reference: strongest non-tree model of Q2 & fixed from Q2: n\_bins=5, alpha=0.01 \\
+\bottomrule
+\end{tabular}

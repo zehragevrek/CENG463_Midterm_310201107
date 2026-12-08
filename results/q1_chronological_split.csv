@@ -1,0 +1,4 @@
+partition,rows,yes rate %
+train (first 70% of rows),31647,5.814137200998514
+validation (next 15%),6782,11.515777056915365
+test (last 15%),6782,39.33942789737541

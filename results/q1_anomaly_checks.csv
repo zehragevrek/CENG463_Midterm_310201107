@@ -1,0 +1,9 @@
+column,check (illustrative thresholds),rows
+pdays,-1 used as a code for 'never contacted' (not a number of days),36954
+balance,negative yearly balance (overdraft),3766
+balance,"balance above 50,000 EUR (extreme right tail)",18
+campaign,more than 20 contacts in the current campaign,244
+previous,more than 50 contacts before this campaign,4
+duration,call lasted 0 seconds,3
+poutcome,'unknown' although the client was contacted before (previous > 0),5
+age,outside 18-100,0

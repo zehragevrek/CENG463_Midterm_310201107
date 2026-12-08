@@ -1,0 +1,6 @@
+model,type,tuned
+Decision tree,single tree,"criterion, max_depth, min_samples_leaf, ccp_alpha, class_weight"
+Random forest,bagging + random feature subsets,"max_depth, max_features, min_samples_leaf, class_weight (100 trees); number of trees studied in (c)"
+AdaBoost,boosting of depth-1 trees (stumps),"n_estimators, learning_rate, class weighting"
+Gradient boosting,boosting of depth-3 regression trees (log-loss),"n_estimators, learning_rate, class weighting"
+Naive Bayes (CategoricalNB),reference: strongest non-tree model of Q2,"fixed from Q2: n_bins=5, alpha=0.01"

@@ -1,0 +1,116 @@
+{
+  "frozen_at": "2026-12-08T00:43:00",
+  "random_seed": 42,
+  "partition_sizes": {
+    "train": 31647,
+    "validation": 6782,
+    "test": 6782
+  },
+  "models_fitted_on": "training partition only",
+  "decision_rule": "most probable class (threshold 0.5)",
+  "candidates": {
+    "Logistic regression": {
+      "from": "Q2",
+      "family": "linear",
+      "hyperparameters": {
+        "C": 100,
+        "class_weight": null
+      }
+    },
+    "Naive Bayes": {
+      "from": "Q2",
+      "family": "probabilistic",
+      "hyperparameters": {
+        "alpha": 0.01,
+        "n_bins": 5
+      }
+    },
+    "k-NN": {
+      "from": "Q2",
+      "family": "instance-based",
+      "hyperparameters": {
+        "n_neighbors": 5,
+        "p": 1,
+        "weights": "uniform"
+      }
+    },
+    "Decision tree": {
+      "from": "Q4",
+      "family": "single tree",
+      "hyperparameters": {
+        "ccp_alpha": 0.001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 1
+      }
+    },
+    "Random forest": {
+      "from": "Q4",
+      "family": "ensemble (bagging)",
+      "hyperparameters": {
+        "class_weight": "balanced_subsample",
+        "max_depth": null,
+        "max_features": 0.33,
+        "min_samples_leaf": 5,
+        "n_estimators": 300
+      }
+    },
+    "AdaBoost": {
+      "from": "Q4",
+      "family": "ensemble (boosting)",
+      "hyperparameters": {
+        "n_estimators": 300,
+        "learning_rate": 1.0,
+        "balanced": true
+      }
+    },
+    "Gradient boosting": {
+      "from": "Q4",
+      "family": "ensemble (boosting)",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "balanced": true
+      }
+    }
+  },
+  "selection_rule": {
+    "criteria": [
+      "performance",
+      "robustness",
+      "interpretability",
+      "cost",
+      "complexity"
+    ],
+    "base_weights": {
+      "performance": 0.4,
+      "robustness": 0.2,
+      "interpretability": 0.15,
+      "cost": 0.15,
+      "complexity": 0.1
+    },
+    "normalisation": "min-max across candidates (ordinal ratings: (rating - 1) / 4)",
+    "tie_break": "if the top two weighted scores differ by < 0.01, prefer the more interpretable model",
+    "interpretability_ratings": {
+      "Logistic regression": 5,
+      "Naive Bayes": 4,
+      "Decision tree": 3,
+      "k-NN": 2,
+      "AdaBoost": 2,
+      "Gradient boosting": 1,
+      "Random forest": 1
+    },
+    "complexity_ratings": {
+      "Logistic regression": 5,
+      "Decision tree": 5,
+      "k-NN": 4,
+      "Random forest": 4,
+      "Naive Bayes": 3,
+      "AdaBoost": 3,
+      "Gradient boosting": 3
+    }
+  },
+  "selected_model": "Decision tree"
+}

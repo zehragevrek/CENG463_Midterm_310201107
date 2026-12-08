@@ -1,0 +1,6 @@
+statistic,value
+mean VALID ROC-AUC,0.6439802336028753
+mean INVALID-B ROC-AUC,0.7039622641509433
+mean difference,0.05998203054806828
+std of difference,0.04216577113930791
+subsamples where INVALID-B > VALID,29 / 30

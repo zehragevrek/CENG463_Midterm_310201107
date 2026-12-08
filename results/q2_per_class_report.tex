@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrr}
+\toprule
+model & class & precision & recall & F1 & support \\
+\midrule
+Dummy (majority) & no & 0.8831 & 1.0000 & 0.9379 & 5989 \\
+Dummy (majority) & yes & 0.0000 & 0.0000 & 0.0000 & 793 \\
+Logistic regression & no & 0.9015 & 0.9855 & 0.9416 & 5989 \\
+Logistic regression & yes & 0.6298 & 0.1866 & 0.2879 & 793 \\
+Naive Bayes (CategoricalNB) & no & 0.9144 & 0.9447 & 0.9293 & 5989 \\
+Naive Bayes (CategoricalNB) & yes & 0.4428 & 0.3317 & 0.3792 & 793 \\
+k-NN & no & 0.9062 & 0.9771 & 0.9403 & 5989 \\
+k-NN & yes & 0.5772 & 0.2358 & 0.3348 & 793 \\
+\bottomrule
+\end{tabular}

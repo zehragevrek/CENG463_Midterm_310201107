@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+model & CV macro-F1 & CV macro-F1 std & validation macro-F1 & validation accuracy & validation PR-AUC & validation ROC-AUC & precision (yes) & recall (yes) & training time (s) & inference time (ms, 6,782 rows) \\
+\midrule
+Decision tree & 0.6804 & 0.0074 & 0.6681 & 0.8344 & 0.3782 & 0.7683 & 0.3611 & 0.5410 & 0.1254 & 7.0671 \\
+Random forest & 0.7031 & 0.0063 & 0.6951 & 0.8713 & 0.4445 & 0.7982 & 0.4520 & 0.4754 & 7.7853 & 160.1790 \\
+AdaBoost & 0.6210 & 0.0074 & 0.6212 & 0.7619 & 0.4190 & 0.7858 & 0.2786 & 0.6520 & 3.8385 & 79.5932 \\
+Gradient boosting & 0.6675 & 0.0071 & 0.6667 & 0.8142 & 0.4561 & 0.8042 & 0.3419 & 0.6368 & 5.1658 & 14.2440 \\
+Naive Bayes (Q2 reference) & 0.6647 & 0.0078 & 0.6543 & 0.8730 & 0.3850 & 0.7613 & 0.4428 & 0.3317 & 0.0430 & 7.3792 \\
+\bottomrule
+\end{tabular}

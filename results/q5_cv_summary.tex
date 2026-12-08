@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrrrrrr}
+\toprule
+model & family & macro-F1 mean & macro-F1 std & accuracy mean & accuracy std & PR-AUC mean & PR-AUC std & ROC-AUC mean & ROC-AUC std \\
+\midrule
+Random forest & ensemble (bagging) & 0.7031 & 0.0070 & 0.8761 & 0.0038 & 0.4427 & 0.0235 & 0.7861 & 0.0105 \\
+Decision tree & single tree & 0.6804 & 0.0083 & 0.8428 & 0.0066 & 0.3912 & 0.0272 & 0.7703 & 0.0153 \\
+Gradient boosting & ensemble (boosting) & 0.6675 & 0.0080 & 0.8162 & 0.0072 & 0.4391 & 0.0172 & 0.7932 & 0.0095 \\
+Naive Bayes & probabilistic & 0.6647 & 0.0087 & 0.8763 & 0.0038 & 0.3849 & 0.0167 & 0.7578 & 0.0105 \\
+k-NN & instance-based & 0.6256 & 0.0108 & 0.8874 & 0.0033 & 0.2898 & 0.0124 & 0.6907 & 0.0039 \\
+AdaBoost & ensemble (boosting) & 0.6210 & 0.0082 & 0.7618 & 0.0075 & 0.4154 & 0.0180 & 0.7773 & 0.0108 \\
+Logistic regression & linear & 0.6172 & 0.0040 & 0.8933 & 0.0013 & 0.4082 & 0.0205 & 0.7652 & 0.0110 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,13 @@
+\begin{tabular}{lrllrrrrr}
+\toprule
+evaluation set & rows & model A & model B & observed macro-F1 difference (A - B) & 95\% CI low & 95\% CI high & share of resamples with A <= B & resamples \\
+\midrule
+validation & 6782 & Random forest & Decision tree & 0.0271 & 0.0161 & 0.0377 & 0.0000 & 10000 \\
+validation & 6782 & Random forest & Gradient boosting & 0.0285 & 0.0162 & 0.0408 & 0.0000 & 10000 \\
+validation & 6782 & Random forest & Naive Bayes & 0.0409 & 0.0263 & 0.0564 & 0.0000 & 10000 \\
+validation & 6782 & Random forest & k-NN & 0.0576 & 0.0401 & 0.0752 & 0.0000 & 10000 \\
+validation & 6782 & Random forest & AdaBoost & 0.0740 & 0.0608 & 0.0869 & 0.0000 & 10000 \\
+validation & 6782 & Random forest & Logistic regression & 0.0804 & 0.0615 & 0.0995 & 0.0000 & 10000 \\
+out-of-fold (training) & 31647 & Random forest & Decision tree & 0.0226 & 0.0176 & 0.0277 & 0.0000 & 10000 \\
+\bottomrule
+\end{tabular}

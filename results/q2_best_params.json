@@ -1,0 +1,33 @@
+{
+  "selection_rule": "highest mean macro-F1, stratified 5-fold CV on the training partition, seed 42",
+  "logistic_regression": {
+    "C": 100,
+    "class_weight": null
+  },
+  "naive_bayes": {
+    "variant": "CategoricalNB",
+    "alpha": 0.01,
+    "n_bins": 5
+  },
+  "knn": {
+    "n_neighbors": 5,
+    "p": 1,
+    "weights": "uniform"
+  },
+  "strongest_non_tree_by_cv_macro_f1": "Naive Bayes (CategoricalNB)",
+  "thresholds_from_oof_train": {
+    "Logistic regression": 0.21,
+    "Naive Bayes (CategoricalNB)": 0.38,
+    "k-NN": 0.21
+  },
+  "oof_train_macro_f1_at_threshold_0.5": {
+    "Logistic regression": 0.6172787254081431,
+    "Naive Bayes (CategoricalNB)": 0.6646992068417271,
+    "k-NN": 0.625584021683015
+  },
+  "oof_train_macro_f1_at_chosen_threshold": {
+    "Logistic regression": 0.687292690220263,
+    "Naive Bayes (CategoricalNB)": 0.6702219293776777,
+    "k-NN": 0.6506455680026944
+  }
+}

@@ -1,0 +1,8 @@
+model,uniform random weights,"random weights near base (Dirichlet, 20 x base)"
+Decision tree,0.2829,0.5485
+Random forest,0.0768,0.2534
+Logistic regression,0.6279,0.1974
+Naive Bayes,0.0124,0.0007
+Gradient boosting,0.0,0.0
+k-NN,0.0,0.0
+AdaBoost,0.0,0.0

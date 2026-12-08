@@ -1,0 +1,9 @@
+model,hyperparameter,values,configurations
+Logistic regression,C,"0.001, 0.01, 0.1, 1, 10, 100",12
+Logistic regression,class_weight,"None, balanced",12
+CategoricalNB,n_bins,"3, 5, 10, 20",16
+CategoricalNB,alpha,"0.01, 0.1, 1, 10",16
+GaussianNB,var_smoothing,"1e-09, 1e-06, 0.001, 0.1, 1",5
+k-NN,n_neighbors,"5, 15, 31, 51",16
+k-NN,weights,"uniform, distance",16
+k-NN,p,"1, 2",16

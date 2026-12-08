@@ -1,0 +1,10 @@
+# CENG463 take-home midterm
+# Install:  pip install -r requirements.txt
+# Exact versions used for the reported results are written to results/environment_q1.txt
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.7  # KBinsDiscretizer(quantile_method=...) is used in common.py
+matplotlib>=3.8
+scipy>=1.11         # Spearman rank correlation in Q5
+jinja2>=3.1        # used by pandas DataFrame.to_latex (LaTeX tables for the report)
+jupyter>=1.0

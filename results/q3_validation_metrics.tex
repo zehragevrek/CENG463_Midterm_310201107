@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & train RMSE (\$) & validation MAE (\$) & validation RMSE (\$) & validation R2 \\
+\midrule
+Dummy (mean) & 115518.912 & 90775.126 & 115722.638 & -0.001 \\
+OLS & 72366.671 & 53072.572 & 71820.064 & 0.615 \\
+Ridge & 72367.474 & 53067.734 & 71824.641 & 0.615 \\
+Lasso & 72379.539 & 53083.021 & 71828.749 & 0.614 \\
+Decision tree & 50559.246 & 41094.247 & 61639.926 & 0.716 \\
+Random forest & 18360.598 & 33532.138 & 50236.158 & 0.811 \\
+\bottomrule
+\end{tabular}

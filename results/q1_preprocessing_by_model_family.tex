@@ -1,0 +1,10 @@
+\begin{tabular}{llll}
+\toprule
+model family & imputation & scaling & categorical encoding \\
+\midrule
+Logistic regression & required & required (regularisation and solver depend on feature scale) & one-hot \\
+Naive Bayes & required & not required; GaussianNB models each feature with its own mean/variance & one-hot (Gaussian/Bernoulli NB) or ordinal codes (CategoricalNB) \\
+k-nearest neighbours & required & essential (distance-based) & one-hot \\
+Decision tree, random forest, boosting & same imputation kept for consistency & not needed (threshold splits are scale-invariant): make\_preprocessor(scale=False) & one-hot (ordinal also possible) \\
+\bottomrule
+\end{tabular}

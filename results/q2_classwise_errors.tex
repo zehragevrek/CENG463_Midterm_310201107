@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+model & Accuracy & Recall (no) & Recall (yes) & missed 'yes' (FN) & false alarms (FP) & correct 'yes' (TP) \\
+\midrule
+Dummy (majority) & 0.8831 & 1.0000 & 0.0000 & 793 & 0 & 0 \\
+Logistic regression & 0.8921 & 0.9855 & 0.1866 & 645 & 87 & 148 \\
+Naive Bayes (CategoricalNB) & 0.8730 & 0.9447 & 0.3317 & 530 & 331 & 263 \\
+k-NN & 0.8904 & 0.9771 & 0.2358 & 606 & 137 & 187 \\
+\bottomrule
+\end{tabular}

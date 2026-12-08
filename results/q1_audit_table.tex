@@ -1,0 +1,23 @@
+\begin{tabular}{lllrrrllll}
+\toprule
+column & type & used in models & unique & missing & missing \% & min & median & max & note \\
+\midrule
+age & numeric & yes & 77 & 0 & 0.00 & 18 & 39.00 & 95 & plausible range \\
+job & categorical & yes & 12 & 288 & 0.64 & - & - & - & 288 'unknown' \\
+marital & categorical & yes & 3 & 0 & 0.00 & - & - & - &  \\
+education & categorical & yes & 4 & 1857 & 4.11 & - & - & - & 1,857 'unknown' \\
+default & categorical & yes & 2 & 0 & 0.00 & - & - & - & near-constant (1.8\% 'yes') \\
+balance & numeric & yes & 7168 & 0 & 0.00 & -8019 & 448.00 & 102127 & 3,766 negative values; long right tail \\
+housing & categorical & yes & 2 & 0 & 0.00 & - & - & - &  \\
+loan & categorical & yes & 2 & 0 & 0.00 & - & - & - &  \\
+contact & categorical & yes & 3 & 13020 & 28.80 & - & - & - & 13,020 'unknown' \\
+day & numeric & yes & 31 & 0 & 0.00 & 1 & 16.00 & 31 & day of month of last contact; no year \\
+month & categorical & yes & 12 & 0 & 0.00 & - & - & - & month of last contact; no year \\
+duration & numeric & no (leakage) & 1573 & 0 & 0.00 & 0 & 180.00 & 4918 & known only after the call: excluded (leakage) \\
+campaign & numeric & yes & 48 & 0 & 0.00 & 1 & 2.00 & 63 & long tail (max 63) \\
+pdays & numeric & yes & 559 & 36954 & 81.74 & 1.00 & 194.00 & 871.00 & -1 = never contacted (36,954 rows): treated as missing \\
+previous & numeric & yes & 41 & 0 & 0.00 & 0 & 0.00 & 275 & 0 for the same 36,954 rows; max 275 \\
+poutcome & categorical & yes & 4 & 36959 & 81.75 & - & - & - & 'unknown' for 36,959 rows (36,954 never contacted) \\
+y & target & target & 2 & 0 & 0.00 & - & - & - & imbalanced: 11.7\% 'yes' \\
+\bottomrule
+\end{tabular}
